@@ -1,0 +1,210 @@
+index.html
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>INU電子図書館 | INU Digital Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Yu Gothic", Meiryo, sans-serif;
+      background: #f3f6fb;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, #004b9a, #2980b9);
+      color: #fff;
+      padding: 12px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+    header p {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+    }
+    nav {
+      background: #0b3370;
+    }
+    nav ul {
+      margin: 0;
+      padding: 0 20px;
+      list-style: none;
+      display: flex;
+      gap: 16px;
+    }
+    nav a {
+      display: block;
+      padding: 8px 10px;
+      color: #fff;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #1456b8;
+    }
+    main {
+      max-width: 900px;
+      margin: 16px auto;
+      padding: 0 16px 40px;
+      background: #fff;
+      border-radius: 4px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    h2 {
+      border-left: 4px solid #0b3370;
+      padding-left: 8px;
+      font-size: 1rem;
+      margin-top: 18px;
+    }
+    p, li {
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .links ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .links li {
+      margin: 4px 0;
+    }
+    .links a {
+      color: #0057c2;
+      text-decoration: none;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    .cinii-box {
+      border: 1px solid #d0d7e2;
+      border-radius: 4px;
+      padding: 10px 12px;
+      background: #f8f9fc;
+      margin-top: 10px;
+    }
+    .cinii-box label {
+      font-size: 0.85rem;
+    }
+    .cinii-box input[type="text"] {
+      width: 100%;
+      padding: 6px 8px;
+      margin: 4px 0 8px;
+      border-radius: 3px;
+      border: 1px solid #ccd3e1;
+      box-sizing: border-box;
+    }
+    .cinii-box button {
+      padding: 6px 12px;
+      border-radius: 3px;
+      border: none;
+      background: #1456b8;
+      color: #fff;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .cinii-box button:hover {
+      background: #0b3f8a;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #555;
+      padding: 12px 8px 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>INU電子図書館</h1>
+    <p>宇宙物理学・自然哲学・AIからAGI, ASI研究　― 久保教授 電子アーカイブ ―</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">トップ</a></li>
+      <li><a href="#search">文献検索</a></li>
+      <li><a href="#series">講義・シリーズ</a></li>
+      <li><a href="#guide">ご利用案内</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>INU電子図書館について</h2>
+      <p>
+        本サイトは、INU研究機構・学長 久保教授による
+        宇宙物理学・自然哲学・AIからAGI, ASI研究の成果を、
+        後世に遺すための電子図書館です。
+      </p>
+      <p>
+        詳細なコンテンツは、NotebookLM および YouTube「物理哲学講座」に収蔵されており、
+        下記リンクからアクセスできます。
+      </p>
+      <div class="links">
+        <ul>
+          <li>📘 INU電子図書館（NotebookLM 本館）  
+            ─ <a href="https://notebooklm.google.com/" target="_blank" rel="noopener">
+              NotebookLM
+            </a>
+          </li>
+          <li>🎥 YouTube 物理哲学講座  
+            ─ <a href="https://www.youtube.com/@user-qx9xf5xs7r" target="_blank" rel="noopener">
+              講義動画一覧
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="search">
+      <h2>国立情報学研究所 CiNii Research を用いた文献検索</h2>
+      <p>
+        久保教授に関連する学術文献・博士論文・研究プロジェクトを調べるには、
+        下の検索窓から <strong>キーワード</strong> を入力して
+        <strong>CiNii Research</strong> を検索してください。
+      </p>
+      <div class="cinii-box">
+        <form method="get" action="https://cir.nii.ac.jp/opensearch/all" target="_blank">
+          <label for="q">キーワード（例：インフレーション宇宙論, 真空の相転移 など）</label>
+          <input id="q" name="q" type="text" placeholder="キーワードを入力してください">
+          <input type="hidden" name="format" value="html">
+          <button type="submit">CiNii Research で検索</button>
+        </form>
+        <p style="font-size:0.8rem; margin-top:6px;">
+          ※ CiNii Research は国立情報学研究所 (NII) が提供する学術情報検索サービスです。
+        </p>
+      </div>
+    </section>
+
+    <section id="series">
+      <h2>主な講義・シリーズ</h2>
+      <ul>
+        <li>インフレーション宇宙論</li>
+        <li>宇宙統一理論</li>
+        <li>宇宙生命論</li>
+        <li>宇宙に残された神秘</li>
+        <li>宇宙は神が創ったのか？</li>
+        <li>AIからAGI, ASI研究（Project X）</li>
+        <li>映像詩・詩と唄の講座</li>
+      </ul>
+      <p>各シリーズの動画と論文は、順次リンクを追加していくことができます。</p>
+    </section>
+
+    <section id="guide">
+      <h2>ご利用案内</h2>
+      <ul>
+        <li>詳細な資料は NotebookLM・YouTube など外部サービスに保存されています。</li>
+        <li>本ページは、それらへの公式入口（ゲートウェイ）として機能します。</li>
+        <li>将来、必要に応じてリンクや説明文を追加・更新できます。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © INU Research Organization, Kubo Laboratory.
+  </footer>
+</body>
+</html>
+
